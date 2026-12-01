@@ -59,7 +59,7 @@ class T2Test {
 
   @Test
   void returnsTrueForAllWhenExtraCandiesIsMaximum() {
-    assertThat(solution.kidsWithCandies(new int[] {1, 50, 100}, 50))
+    assertThat(solution.kidsWithCandies(new int[] {50, 75, 100}, 50))
         .containsExactly(true, true, true);
   }
 
