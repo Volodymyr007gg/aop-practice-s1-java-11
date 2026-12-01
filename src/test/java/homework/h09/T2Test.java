@@ -12,19 +12,19 @@ class T2Test {
   @Test
   void returnsExpectedForExample1() {
     assertThat(solution.kidsWithCandies(new int[] {2, 3, 5, 1, 3}, 3))
-            .containsExactly(true, true, true, false, true);
+        .containsExactly(true, true, true, false, true);
   }
 
   @Test
   void returnsExpectedForExample2() {
     assertThat(solution.kidsWithCandies(new int[] {4, 2, 1, 1, 2}, 1))
-            .containsExactly(true, false, false, false, false);
+        .containsExactly(true, false, false, false, false);
   }
 
   @Test
   void returnsExpectedForExample3() {
     assertThat(solution.kidsWithCandies(new int[] {12, 1, 12}, 10))
-            .containsExactly(true, false, true);
+        .containsExactly(true, false, true);
   }
 
   @Test
@@ -39,14 +39,12 @@ class T2Test {
 
   @Test
   void returnsTrueForAllWhenAllEqual() {
-    assertThat(solution.kidsWithCandies(new int[] {3, 3, 3}, 1))
-            .containsExactly(true, true, true);
+    assertThat(solution.kidsWithCandies(new int[] {3, 3, 3}, 1)).containsExactly(true, true, true);
   }
 
   @Test
   void returnsTrueOnlyForMaxWhenExtraCandiesIsMinimum() {
-    assertThat(solution.kidsWithCandies(new int[] {1, 2, 3}, 1))
-            .containsExactly(false, true, true);
+    assertThat(solution.kidsWithCandies(new int[] {1, 2, 3}, 1)).containsExactly(false, true, true);
   }
 
   @Test
@@ -62,13 +60,13 @@ class T2Test {
   @Test
   void returnsTrueForAllWhenExtraCandiesIsMaximum() {
     assertThat(solution.kidsWithCandies(new int[] {1, 50, 100}, 50))
-            .containsExactly(true, true, true);
+        .containsExactly(true, true, true);
   }
 
   @Test
   void keepsOriginalOrder() {
     assertThat(solution.kidsWithCandies(new int[] {10, 1, 10, 1}, 5))
-            .containsExactly(true, false, true, false);
+        .containsExactly(true, false, true, false);
   }
 
   @Test
@@ -86,9 +84,9 @@ class T2Test {
     candies[99] = 100;
 
     assertThat(solution.kidsWithCandies(candies, 1))
-            .hasSize(100)
-            .endsWith(true)
-            .containsOnlyOnce(true);
+        .hasSize(100)
+        .endsWith(true)
+        .containsOnlyOnce(true);
   }
 
   @Test
@@ -96,7 +94,7 @@ class T2Test {
     int[] candies = {1, 2, 3};
 
     assertThat(solution.kidsWithCandies(candies, 1))
-            .isNotSameAs(solution.kidsWithCandies(candies, 1))
-            .isEqualTo(Arrays.asList(false, true, true));
+        .isNotSameAs(solution.kidsWithCandies(candies, 1))
+        .isEqualTo(Arrays.asList(false, true, true));
   }
 }
